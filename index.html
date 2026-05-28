@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>URL Shortener</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>کوتاه کننده لینک</h1>
+
+        <div class="input-box">
+
+            <input type="text" id="urlInput" placeholder="لینک خود را وارد کنید" />
+
+            <select id="expireSelect">
+
+                <option value="0">بدون انقضا</option>
+
+                <option value="1"> 1 ساعت</option>
+
+                <option value="24"> 1 روز </option>
+
+                <option value="168"> 1 هفته</option>
+
+            </select>
+
+            <button id="shortBtn">
+                کوتاه کن
+            </button>
+
+        </div>
+
+        <div class="result-box" id="resultBox">
+
+            <p>لینک کوتاه شده:</p>
+
+            <a id="shortLink" target="_blank"></a>
+
+        </div>
+
+
+
+        <!-- Search Box -->
+        <input type="text" id="searchInput" placeholder="جستجو در تاریخچه" />
+
+
+
+        <!-- History -->
+        <div class="history-box">
+
+            <h2>تاریخچه لینک‌ها</h2>
+
+            <ul id="historyList"></ul>
+
+        </div>
+
+
+
+
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
