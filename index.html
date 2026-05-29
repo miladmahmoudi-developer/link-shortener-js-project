@@ -5,12 +5,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- عنوان صفحه -->
     <title>URL Shortener</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css" />
+    <!-- فایل استایل اصلی -->
+    <link rel="stylesheet" href="css/style.css" />
 
-    <!-- SweetAlert -->
+    <!-- SweetAlert2 برای نمایش اعلان‌های زیبا -->
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
 
@@ -18,62 +19,59 @@
 
     <div class="container">
 
+        <!-- عنوان اصلی برنامه -->
         <h1>کوتاه کننده لینک</h1>
 
+        <!-- بخش ورودی لینک و تنظیمات انقضا -->
         <div class="input-box">
 
+            <!-- فیلد ورود لینک -->
             <input type="text" id="urlInput" placeholder="لینک خود را وارد کنید" />
 
+            <!-- انتخاب زمان انقضا لینک -->
             <select id="expireSelect">
-
                 <option value="0">بدون انقضا</option>
-
-                <option value="1"> 1 ساعت</option>
-
-                <option value="24"> 1 روز </option>
-
-                <option value="168"> 1 هفته</option>
-
+                <option value="1">۱ ساعت</option>
+                <option value="24">۱ روز</option>
+                <option value="168">۱ هفته</option>
             </select>
 
+            <!-- دکمه کوتاه کردن لینک -->
             <button id="shortBtn">
                 کوتاه کن
             </button>
 
         </div>
 
+        <!-- بخش نمایش لینک کوتاه شده (ابتدا مخفی است) -->
         <div class="result-box" id="resultBox">
 
             <p>لینک کوتاه شده:</p>
-
             <a id="shortLink" target="_blank"></a>
 
         </div>
 
 
-
-        <!-- Search Box -->
+        <!-- فیلد جستجو در تاریخچه -->
         <input type="text" id="searchInput" placeholder="جستجو در تاریخچه" />
 
 
-
-        <!-- History -->
+        <!-- باکس تاریخچه لینک‌ها -->
         <div class="history-box">
 
             <h2>تاریخچه لینک‌ها</h2>
-
+            <!-- لیست تاریخچه توسط جاوااسکریپت پر می‌شود -->
             <ul id="historyList"></ul>
 
         </div>
 
-
-
-
-
     </div>
 
+    <!-- کتابخانه QR Code -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-    <script src="script.js"></script>
+
+    <!-- فایل جاوااسکریپت اصلی برنامه -->
+    <script src="js/script.js"></script>
 
 </body>
 
